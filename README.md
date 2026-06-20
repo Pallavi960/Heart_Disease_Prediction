@@ -22,7 +22,7 @@ The project is built using Python, Scikit-Learn, Streamlit, and Support Vector M
 The dataset contains patient health information such as:
 
 - Age
-- Sex
+- Gender
 - Resting Blood Pressure
 - Cholesterol
 - Fasting Blood Sugar
